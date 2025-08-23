@@ -13,14 +13,23 @@ public class Main {
         s1.setName("Tania");
         s1.setAge(26);
         s1.setRoll_no(45);
+        s1.setName("Anwesha");
+        s1.setAge(26);
+        s1.setRoll_no(46);
         System.out.println(s1);
-        Configuration cfg = new Configuration();
+       /* Configuration cfg = new Configuration();
+        cfg.addAnnotatedClass(Student.class);
         cfg.configure();
-        cfg.addAnnotatedClass(org.example.Student.class);
-        SessionFactory sf = cfg.buildSessionFactory();
+        SessionFactory sf = cfg.buildSessionFactory();*/
+        SessionFactory sf = new Configuration().addAnnotatedClass(Student.class).configure().buildSessionFactory();
         Session session = sf.openSession();
         Transaction txn = session.beginTransaction();
+        session.persist(s1);
         txn.commit();
+        session.close();
+        sf.close();
+
+
 
 
     }

@@ -5,10 +5,11 @@ import jakarta.persistence.Id;
 
 @Entity
 public class Student {
-    @Id
-    private int roll_no;
     private int age;
     private String name;
+    @Id
+    private int roll_no;
+
 
     public int getRoll_no() {
         return roll_no;
