@@ -1,4 +1,4 @@
-package org.onetoone;
+package org.hibernate_onetoonemapping;
 import org.hibernate.cfg.Configuration;
 import org.hibernate.SessionFactory;
 import org.hibernate.Session;

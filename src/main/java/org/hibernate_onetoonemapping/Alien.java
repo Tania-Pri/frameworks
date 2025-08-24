@@ -1,4 +1,4 @@
-package org.onetoone;
+package org.hibernate_onetoonemapping;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.Id;
